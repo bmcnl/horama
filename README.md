@@ -1,4 +1,4 @@
-# Le Studio — site vitrine
+# Horama Studio — site vitrine
 
 Site d'une page pour un studio web parisien (sites vitrines, boutiques Shopify, landing pages, refontes). HTML et CSS statiques, sans dépendance.
 
@@ -29,7 +29,6 @@ python3 src/build.py
 
 ## À compléter avant la mise en ligne
 
-- Nom du studio et email (« Le Studio » et bonjour@lestudio.fr sont provisoires)
+- Email de contact (bonjour@lestudio.fr est provisoire)
 - Mentions légales (raison sociale, adresse, SIRET)
-- Détail des offres et réponses de la FAQ
 - Envoi du formulaire de contact (il n'envoie rien pour l'instant)
