@@ -30,5 +30,5 @@ python3 src/build.py
 ## À compléter avant la mise en ligne
 
 - Email de contact (bonjour@lestudio.fr est provisoire)
-- Mentions légales (raison sociale, adresse, SIRET)
+- Mentions légales (raison sociale, adresse, SIRET) : retirées du site pour le moment, obligatoires avant la mise en ligne
 - Envoi du formulaire de contact (il n'envoie rien pour l'instant)
